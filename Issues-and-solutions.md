@@ -7,4 +7,4 @@ After refactoring the code the scroll functionality had issues. The following li
 
 **2. Backspace key doesn't work**
 Status: Confirmation needed  
-The event listener wasn't recognizing the backspace key when Bashell was used on some systems. The code to listen for keyboard inputs was changed from 'onkeypress="listenAndWrite(event)"' to 'onkeydown="listenAndWrite(event)"'
+The event listener wasn't recognizing the backspace key when Bashell was used on some systems. The code to listen for keyboard inputs was changed from `onkeypress="listenAndWrite(event)"` to `onkeydown="listenAndWrite(event)"`
